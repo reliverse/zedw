@@ -1,0 +1,13 @@
+{
+  "name": "@reliverse/tsconfig",
+  "version": "0.0.1",
+  "private": true,
+  "files": [
+    "base.json",
+    "bun.json"
+  ],
+  "exports": {
+    "./base.json": "./base.json",
+    "./bun.json": "./bun.json"
+  }
+}

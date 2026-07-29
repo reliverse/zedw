@@ -1,0 +1,10 @@
+{
+  "extends": "@reliverse/tsconfig/bun.json",
+  "compilerOptions": {
+    "rootDir": "."
+  },
+  "include": [
+    "src/**/*.ts",
+    "tests/**/*.ts"
+  ]
+}
